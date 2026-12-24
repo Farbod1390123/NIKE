@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike | Just Do It</title>
+    <!-- اتصال به فایل CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- آیکون‌ها -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">NIKE</div>
+        <ul class="nav-links">
+            <li><a href="#">Men</a></li>
+            <li><a href="#">Women</a></li>
+            <li><a href="#">Kids</a></li>
+            <li><a href="#">Sale</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fas fa-search"></i>
+            <i class="fas fa-shopping-bag"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>MOVE YOUR LIMITS</h1>
+            <p>New Collection Available Now</p>
+            <a href="#products" class="btn-main">Shop Collection</a>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="running">Running</button>
+        <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+    </div>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="product-grid" id="productGrid">
+            <!-- محصولات توسط JS اینجا ساخته می‌شوند -->
+        </div>
+    </section>
+
+
+    <!-- اتصال به فایل JS -->
+    <script src="script.js"></script>
+</body>
+</html>
